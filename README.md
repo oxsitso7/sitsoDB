@@ -75,10 +75,10 @@ Can return any data type. Searches the entire database with the name parameter a
 ```
 Returns no vaule, main purpose of this is to delete data from the database.  
 
-6. `*load_data()`
+6. `load_data()`
 This function is automatically run when needed. Loads data into the file to enable reading, outputing.  
 
-## Contact and Contrubution
+## Contact and Contribution
 All contributions, bug reports, bug fixes, documentation improvements and ideas are very much welcome.
 
 Wanna contact me personally?  
