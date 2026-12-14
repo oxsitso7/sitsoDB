@@ -1,5 +1,5 @@
 # sitsoDB - A Data Management Library
-**sitsoDB** is a python library uploaded on PyPi *(Python Packing Index)* and can be installed from the terminal using the command `pip install sitsoDB`. This project was greatly insipred by the [Pandas Python library](https://github.com/pandas-dev/pandas) and is a learning project for myself i wanted to share, this was built by a 15 yo btw :)
+**sitsoDB** is a python library uploaded on PyPi *(Python Packing Index)* and can be installed from the terminal using the command `pip install sitsoDB`. This project was greatly insipred by the [Pandas Python library](https://github.com/pandas-dev/pandas) and is a learning project for myself i wanted to share, this was built by a 15 yo btw :) *(now 17 :)*
 
 ## How To Use
 This project has **6 funtions** of which **1** is **not** needed in your personal project because it is automatically called by the system when needed.  
