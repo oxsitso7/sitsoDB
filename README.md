@@ -48,7 +48,7 @@ This library works with only three data structures being:
 returns a dictionary or list.    
 `print_terminal` `=` `True`, by default is 
 set to `True`.  
-This function checks whether to print the database to the terminal or not.  
+This parameterchecks whether to print the database to the terminal or not.  
 It also returns both `dict` and `list` when assigned to a variable.
 
 2. `add_items()`
