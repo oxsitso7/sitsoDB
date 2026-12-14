@@ -65,13 +65,13 @@ Creates a `.csv` file out of the data you are exporting using *name* parameter f
 
 4. `get_item()`
 ```python
-get_item(dtype: str, name: str) -> any:
+.get_item(dtype: str, name: str) -> any:
 ```
 Can return any data type. Searches the entire database with the name parameter and pulls the details. The engine of this function is the Pandas `get` function.  
 
 5. `remove_item()`
 ```python
-remove_item(dtype: str, name: str) -> None:
+.remove_item(dtype: str, name: str) -> None:
 ```
 Returns no vaule, main purpose of this is to delete data from the database.  
 
@@ -87,4 +87,4 @@ Wanna contact me personally?
 Check my profile for social handles and more of my projects ;)  
 
 
-# Thank You ❤️
+# Thank You ❤️ :)
