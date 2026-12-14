@@ -51,7 +51,7 @@ set to `True`.
 This parameter checks whether to print the database to the terminal or not.  
 It also returns both `dict` and `list` when assigned to a variable.
 
-2. `add_items()`
+2. `add_item()`
 ```python
 .add_item(dtype: str, name: str | None, mode: str ="w", *args, **kwargs) -> None:
 ```
