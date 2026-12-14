@@ -1,0 +1,4 @@
+include seriesDB.csv
+include shelfDB.csv
+include standardDB.scv
+include setup.py
